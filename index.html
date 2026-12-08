@@ -111,7 +111,7 @@
 <body>
 
   <h1>Ryan Hou</h1>
-  <p class="muted">Quant Research · MAFN · Rates / Vol / Alt-Data</p>
+  <p class="muted">Quant Research · MAFN · Microstructure / Equity Alpha / Alt-Data</p>
 
   <!-- Links -->
   <div class="card">
@@ -126,8 +126,61 @@
   <div class="card">
     <h2>Featured Projects</h2>
     <p class="section-intro">
-      Selected research and tooling work across derivatives, rates, equity data, and portfolio backtesting.
+      Selected research and tooling work across market microstructure, execution, disclosure signals, derivatives, and portfolio backtesting.
     </p>
+
+
+    <div class="item">
+      <div class="item-title">
+        Queue-Aware Fill Probability and Adverse Selection
+      </div>
+      <div class="project-meta">Market microstructure · L3 order books · Execution research</div>
+      <div class="item-desc">
+        C++20 and Python research pipeline connecting FIFO queue position to fill probability,
+        adverse selection, latency sensitivity, and passive-versus-aggressive execution decisions.
+      </div>
+      <ul class="project-points">
+        <li>Reconstructed deterministic L3 order books across 30 NASDAQ ITCH SPY sessions, extracting multi-level order-flow imbalance and 2.54 million resting-order lifecycle samples.</li>
+        <li>Used competing-risks fill and cancellation models with an 18/5/7-session chronological split, reducing OOS Brier score by 4.5% versus a strong order-level baseline (12.7% versus L2+OFI; AUC 0.852).</li>
+        <li>Measured adverse selection and latency pick-off costs, then evaluated an Implementation Shortfall router on 473K blind OOS decisions: +0.31 ticks/share net versus always-cross and +0.13 ticks versus always-passive across 7/7 OOS sessions.</li>
+      </ul>
+      <div class="tag-row">
+        <span class="tag">C++20 / Python</span>
+        <span class="tag">L3 / FIFO</span>
+        <span class="tag">Competing Risks</span>
+        <span class="tag">Adverse Selection</span>
+        <span class="tag">Execution</span>
+      </div>
+      <div class="links">
+        <a href="https://github.com/RyanHou0303/queue-aware-lob" target="_blank" rel="noopener noreferrer" aria-label="View Queue-Aware LOB repository">Repository</a>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="item-title">
+        Incremental Information in SEC Disclosure Changes
+      </div>
+      <div class="project-meta">Alternative data · Financial NLP · Equity alpha research</div>
+      <div class="item-desc">
+        Point-in-time research on year-over-year changes in U.S. 10-K filings from 2015–2024,
+        isolating new information in Risk Factors and MD&amp;A from recurring boilerplate.
+      </div>
+      <ul class="project-points">
+        <li>Aligned disclosure sections and paragraphs across annual filings, using TF-IDF and embedding similarity to isolate revised or newly added text.</li>
+        <li>Constructed disclosure-change and financial-language signals, then neutralized exposures to Fama–French factors, style characteristics, and price momentum.</li>
+        <li>Evaluated out-of-sample Rank IC and alpha decay across 1- to 5-day delayed entry windows, comparing TF-IDF and embedding-based research branches.</li>
+      </ul>
+      <div class="tag-row">
+        <span class="tag">Python</span>
+        <span class="tag">SEC EDGAR</span>
+        <span class="tag">TF-IDF / Embeddings</span>
+        <span class="tag">Factor Neutralization</span>
+        <span class="tag">Alpha Decay</span>
+      </div>
+      <div class="links">
+        <a href="https://github.com/RyanHou0303/sec-disclosure-alpha" target="_blank" rel="noopener noreferrer" aria-label="View SEC Disclosure Alpha repository">Repository</a>
+      </div>
+    </div>
 
     <div class="item">
       <div class="item-title">
@@ -261,8 +314,9 @@
   </div>
 
   <p class="muted">
-    Last updated: <time datetime="2026-10-23">October 23, 2026</time>
+    Last updated: <time datetime="2026-12-08">December 8, 2026</time>
   </p>
 
 </body>
 </html>
+
